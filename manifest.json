@@ -1,0 +1,16 @@
+{
+    "manifest_version": 3,
+    "version": "1.0.0",
+    "name": "Pathmark",
+    "action": {
+        "default_popup": "index.html"
+    },
+    "icons": {
+    "32": "public/icon32.png",
+    "48": "public/icon48.png",
+    "128": "public/icon128.png"
+    },
+    "permissions": [
+        "tabs"
+    ]
+}
